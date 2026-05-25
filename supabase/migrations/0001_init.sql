@@ -24,8 +24,8 @@ create index if not exists answers_question_id_idx
   on public.answers (question_id);
 
 -- 3. 開啟 Realtime（讓前端 subscribe 變動）
-alter publication supabase_realtime add table public.questions;
-alter publication supabase_realtime add table public.answers;
+--alter publication supabase_realtime add table public.questions;
+--alter publication supabase_realtime add table public.answers;
 
 -- 4. RLS：匿名使用者可讀、可發問、可按讚（incrementing likes）
 alter table public.questions enable row level security;
